@@ -1,0 +1,5 @@
+usr/include/dtk5/
+usr/lib/*/libdtklog.so
+usr/lib/*/pkgconfig/dtklog.pc
+usr/lib/*/qt5/mkspecs/
+usr/lib/*/cmake/DtkLog/
